@@ -1,0 +1,12 @@
+build/
+*.apk
+*.jar
+*.dex
+*.p12
+*.pfx
+*.keystore
+*.jks
+*.log
+.env
+local.properties
+

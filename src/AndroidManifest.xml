@@ -1,0 +1,36 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="local.zeus.icons" android:versionCode="13" android:versionName="7.1">
+ <uses-sdk android:minSdkVersion="30" android:targetSdkVersion="35"/>
+ <permission android:name="local.zeus.icons.CONTROL" android:protectionLevel="signature"/>
+ <uses-permission android:name="local.zeus.icons.CONTROL"/>
+ <queries><package android:name="com.miui.home"/>
+   <intent><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent>
+   <intent><action android:name="org.adw.launcher.THEMES"/></intent>
+   <intent><action android:name="com.novalauncher.THEME"/></intent>
+   <intent><action android:name="com.gau.go.launcherex.theme"/></intent>
+   <intent><action android:name="com.dlto.atom.launcher.THEME"/></intent>
+   <intent><action android:name="net.oneplus.launcher.icons"/></intent>
+   <intent><action android:name="com.anddoes.launcher.THEME"/></intent>
+   <intent><action android:name="com.teslacoilsw.launcher.THEME"/></intent>
+   <intent><action android:name="com.fede.launcher.THEME_ICONPACK"/></intent>
+   <intent><action android:name="com.tsf.shell.themes"/></intent>
+   <intent><action android:name="com.actionlauncher.THEME"/></intent>
+   <intent><action android:name="com.ss.launcher2.THEME"/></intent>
+ </queries>
+ <application android:label="Zeus Icons" android:icon="@drawable/zeus" android:allowBackup="false" android:theme="@android:style/Theme.Material.Light.NoActionBar">
+  <meta-data android:name="xposedmodule" android:value="true"/>
+  <meta-data android:name="xposeddescription" android:value="MiuiHome 601052412 / workspace + dock + 1x2 / Icon packs"/>
+  <meta-data android:name="xposedminversion" android:value="82"/>
+  <meta-data android:name="xposedscope" android:resource="@array/scope"/>
+  <provider android:name=".ConfigProvider" android:authorities="local.zeus.icons.settings" android:exported="true" android:writePermission="local.zeus.icons.CONTROL"/>
+  <activity android:name=".SettingsActivity" android:exported="true">
+   <intent-filter>
+    <action android:name="android.intent.action.MAIN"/>
+    <category android:name="android.intent.category.LAUNCHER"/>
+   </intent-filter>
+   <intent-filter>
+    <action android:name="android.intent.action.MAIN"/>
+    <category android:name="de.robv.android.xposed.category.MODULE_SETTINGS"/>
+   </intent-filter>
+  </activity>
+ </application>
+</manifest>
